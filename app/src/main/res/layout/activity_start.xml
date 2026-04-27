@@ -1,0 +1,31 @@
+<?xml version="1.0" encoding="utf-8"?>
+<LinearLayout xmlns:android="http://schemas.android.com/apk/res/android"
+    android:layout_width="match_parent"
+    android:layout_height="match_parent"
+    android:background="@drawable/bg_gradient"
+    android:gravity="center"
+    android:orientation="vertical"
+    android:padding="40dp">
+
+    <androidx.appcompat.widget.AppCompatButton
+        android:id="@+id/btnStartLogin"
+        android:layout_width="match_parent"
+        android:layout_height="56dp"
+        android:layout_marginBottom="16dp"
+        android:background="@drawable/bg_button_login"
+        android:text="ВХОД"
+        android:textAllCaps="false"
+        android:textColor="@color/start_btn_text"
+        android:textSize="22sp" />
+
+    <androidx.appcompat.widget.AppCompatButton
+        android:id="@+id/btnStartRegister"
+        android:layout_width="match_parent"
+        android:layout_height="50dp"
+        android:background="@drawable/bg_button_register"
+        android:text="РЕГИСТРАЦИЯ"
+        android:textAllCaps="false"
+        android:textColor="@color/start_btn_text"
+        android:textSize="16sp" />
+
+</LinearLayout>

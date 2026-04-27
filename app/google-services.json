@@ -1,0 +1,29 @@
+{
+  "project_info": {
+    "project_number": "140273941996",
+    "project_id": "budget-1f27a",
+    "storage_bucket": "budget-1f27a.firebasestorage.app"
+  },
+  "client": [
+    {
+      "client_info": {
+        "mobilesdk_app_id": "1:140273941996:android:57a1d0982a0251958394c9",
+        "android_client_info": {
+          "package_name": "com.example.ychet"
+        }
+      },
+      "oauth_client": [],
+      "api_key": [
+        {
+          "current_key": "AIzaSyBWj-76obV-H9ng1k4SYlfGDOYENWIRR1Y"
+        }
+      ],
+      "services": {
+        "appinvite_service": {
+          "other_platform_oauth_client": []
+        }
+      }
+    }
+  ],
+  "configuration_version": "1"
+}

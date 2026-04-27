@@ -1,0 +1,7 @@
+<?xml version="1.0" encoding="utf-8"?>
+<menu xmlns:android="http://schemas.android.com/apk/res/android">
+    <item android:id="@+id/sort_date_desc" android:title="Сначала новые" />
+    <item android:id="@+id/sort_date_asc" android:title="Сначала старые" />
+    <item android:id="@+id/sort_amount_desc" android:title="Сумма по убыванию" />
+    <item android:id="@+id/sort_amount_asc" android:title="Сумма по возрастанию" />
+</menu>

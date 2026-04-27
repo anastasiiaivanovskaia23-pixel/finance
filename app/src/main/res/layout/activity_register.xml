@@ -1,0 +1,94 @@
+<?xml version="1.0" encoding="utf-8"?>
+<LinearLayout xmlns:android="http://schemas.android.com/apk/res/android"
+    android:layout_width="match_parent"
+    android:layout_height="match_parent"
+    android:background="@drawable/bg_gradient"
+    android:gravity="center"
+    android:orientation="vertical"
+    android:padding="32dp">
+
+    <TextView
+        android:layout_width="wrap_content"
+        android:layout_height="wrap_content"
+        android:layout_marginBottom="40dp"
+        android:text="РЕГИСТРАЦИЯ"
+        android:textColor="@color/register_title_color"
+        android:textSize="36sp"
+        android:textStyle="normal" />
+
+    <TextView
+        android:layout_width="match_parent"
+        android:layout_height="wrap_content"
+        android:layout_marginBottom="4dp"
+        android:text="Email"
+        android:textColor="@color/register_label_color"
+        android:textSize="14sp" />
+
+    <EditText
+        android:id="@+id/etRegisterLogin"
+        android:layout_width="match_parent"
+        android:layout_height="45dp"
+        android:layout_marginBottom="16dp"
+        android:background="@drawable/bg_rounded_edittext"
+        android:inputType="textEmailAddress"
+        android:paddingHorizontal="16dp"
+        android:textColor="@color/register_input_text"
+        android:textColorHint="@color/register_link_color"
+        android:hint="example@mail.com" />
+
+    <TextView
+        android:layout_width="match_parent"
+        android:layout_height="wrap_content"
+        android:layout_marginBottom="4dp"
+        android:text="Пароль"
+        android:textColor="@color/register_label_color"
+        android:textSize="14sp" />
+
+    <EditText
+        android:id="@+id/etRegisterPassword"
+        android:layout_width="match_parent"
+        android:layout_height="45dp"
+        android:layout_marginBottom="16dp"
+        android:background="@drawable/bg_rounded_edittext"
+        android:inputType="textPassword"
+        android:textColor="@color/register_input_text"
+        android:paddingHorizontal="16dp" />
+
+    <TextView
+        android:layout_width="match_parent"
+        android:layout_height="wrap_content"
+        android:layout_marginBottom="4dp"
+        android:text="Повторите пароль"
+        android:textColor="@color/register_label_color"
+        android:textSize="14sp" />
+
+    <EditText
+        android:id="@+id/etRegisterConfirmPassword"
+        android:layout_width="match_parent"
+        android:layout_height="45dp"
+        android:layout_marginBottom="32dp"
+        android:background="@drawable/bg_rounded_edittext"
+        android:inputType="textPassword"
+        android:textColor="@color/register_input_text"
+        android:paddingHorizontal="16dp" />
+
+    <androidx.appcompat.widget.AppCompatButton
+        android:id="@+id/btnRegister"
+        android:layout_width="match_parent"
+        android:layout_height="55dp"
+        android:layout_marginBottom="16dp"
+        android:background="@drawable/bg_button_register"
+        android:text="ЗАРЕГИСТРИРОВАТЬСЯ"
+        android:textAllCaps="false"
+        android:textColor="@color/register_btn_text_color"
+        android:textSize="18sp" />
+
+    <TextView
+        android:id="@+id/tvToLogin"
+        android:layout_width="wrap_content"
+        android:layout_height="wrap_content"
+        android:text="Уже есть аккаунт? Войти"
+        android:textColor="@color/register_link_color"
+        android:textSize="14sp" />
+
+</LinearLayout>
